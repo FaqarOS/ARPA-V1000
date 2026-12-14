@@ -194,7 +194,7 @@
   var CFG = {
     eventDate:  [2026, 12, 18],        // tarikh majlis (tahun, bulan, hari)
     eventStart: [19, 30],              // jam mula (waktu Malaysia) – 7.30 malam
-    countdownTarget: '2026-12-17T19:30:00+08:00',   // sama dengan kiraan detik di laman utama: bilangan hari = lantai (baki masa / 24 jam)
+    countdownTarget: '2026-12-18T19:30:00+08:00',   // sama dengan kiraan detik di laman utama: bilangan hari = lantai (baki masa / 24 jam)
     eventEnd:   [23, 0],               // jam tamat (waktu Malaysia) – 11.00 malam
     useMYT:     true,                  // true = waktu Malaysia (UTC+8) untuk semua pelawat; false = tarikh setempat pelawat
     tzHours:    8,
@@ -2352,8 +2352,8 @@
       r.onload=function(){var m=PANELS[d].members[k];m.photo=r.result;setPh(c.querySelector('.dk-ph'),r.result,m.name);var pc=decks[d].cards[k];if(pc)setPh(pc.querySelector('.dk-ph'),r.result,m.name);};r.readAsDataURL(f);});
     (function(){var m=/^#panel-(\d)$/.exec(location.hash);if(m&&PANELS[m[1]-1])openPage(m[1]-1,null);})();
   
-    /* countdown to 17 Dis 2026, 7.30 malam (MYT). Uji pratonton: tambah ?preview=tahniah (lihat peralihan 5 saat) atau ?now=2026-12-17T19:29:50+08:00 pada URL */
-    var target=new Date('2026-12-17T19:30:00+08:00').getTime(),start=new Date('2026-09-01T00:00:00+08:00').getTime(),C=326.7,last={};
+    /* countdown to 18 Dis 2026, 7.30 malam (MYT). Uji pratonton: tambah ?preview=tahniah (lihat peralihan 5 saat) atau ?now=2026-12-18T19:29:50+08:00 pada URL */
+    var target=new Date('2026-12-18T19:30:00+08:00').getTime(),start=new Date('2026-09-01T00:00:00+08:00').getTime(),C=326.7,last={};
     var OFF=0;try{var qp=new URLSearchParams(location.search),qn=qp.get('now');
       if(qp.get('preview')==='tahniah')OFF=target-5000-Date.now();else if(qn){var tn=Date.parse(qn);if(!isNaN(tn))OFF=tn-Date.now();}}catch(x){}
     function NOW(){return Date.now()+OFF;}
@@ -2410,8 +2410,8 @@
         t.scrollIntoView({behavior:RMQ?'auto':'smooth',block:'start'});setTimeout(function(){var b=document.querySelector('.day[data-day="'+d+'"]');if(b)b.click();},RMQ?0:550);});
       var live=document.getElementById('evLive'),lt=document.getElementById('evLiveT');
       function stat(){var n=new Date(NOW()+28800000),ds=n.toISOString().slice(0,10),m=n.getUTCHours()*60+n.getUTCMinutes(),txt,on=false;
-        if(ds<'2026-12-17'){var ms=target-NOW(),d=Math.ceil(ms/86400000);txt=ms>86400000?'Bermula dalam '+d+' hari':'Bermula dalam '+Math.floor(ms/3600000)+' j '+Math.floor(ms%3600000/60000)+' min';}
-        else if(ds>'2026-12-17'){txt='Majlis telah tamat';}
+        if(ds<'2026-12-18'){var ms=target-NOW(),d=Math.ceil(ms/86400000);txt=ms>86400000?'Bermula dalam '+d+' hari':'Bermula dalam '+Math.floor(ms/3600000)+' j '+Math.floor(ms%3600000/60000)+' min';}
+        else if(ds>'2026-12-18'){txt='Majlis telah tamat';}
         else if(m<1170){txt='Bermula malam ini, 7.30 malam';}
         else if(m<1380){txt='Sedang berlangsung';on=true;}
         else{txt='Majlis telah tamat';}
@@ -2438,7 +2438,7 @@
       ["11.00 malam","Majlis tamat",0]]};
     var AC_T={1:'JUMAAT, 18 DISEMBER 2026'};
     function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
-    var DAYD={1:'2026-12-17'},LOC='Pusat Konvensyen MBSA (MBSA Convention Centre), Shah Alam';
+    var DAYD={1:'2026-12-18'},LOC='Pusat Konvensyen MBSA (MBSA Convention Centre), Shah Alam';
     function mins(t){var m=/(\d+)\.(\d+)\s*(pagi|tengah hari|petang|malam)/.exec(t);if(!m)return 0;var h=+m[1];if(m[3]!=='pagi'&&h<12)h+=12;return h*60+(+m[2]);}
     var SES={};[1].forEach(function(d){var a=SES[d]=AC[d].map(function(x,i){return {i:i,time:x[0],title:x[1],star:!!x[2],subs:x[3]||[],s:mins(x[0])};});
       a.forEach(function(o,i){var n=null;for(var j=i+1;j<a.length;j++)if(a[j].s>o.s){n=a[j].s;break;}o.e=n==null?o.s:n;});});
