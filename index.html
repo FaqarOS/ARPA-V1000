@@ -1475,8 +1475,8 @@
     </div>
         <div class="wrap hero-foot">
       <div class="ev" id="ev">
-        <div class="ev-seg"><i class="ev-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span class="ev-tx"><em>Tarikh</em><b>18 Disember 2026</b><span class="ev-chips"><button type="button" class="ev-chip" data-day="1" aria-label="Lihat aturcara majlis, Jumaat 18 Disember">Jumaat <u>18 Dis</u></button></span></span></div>
-        <div class="ev-seg"><i class="ev-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span class="ev-tx"><em>Masa</em><b>7.30 malam &ndash; 11.00 malam</b><span class="ev-live" id="evLive" role="status"><s aria-hidden="true"></s><span id="evLiveT">Jumaat malam</span></span></span></div>
+        <div class="ev-seg"><i class="ev-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span class="ev-tx"><em>Tarikh</em><b>18 Disember 2026</b></span></div>
+        <div class="ev-seg"><i class="ev-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span class="ev-tx"><em>Masa</em><b>7.30 malam &ndash; 11.00 malam</b></span></div>
         <a class="ev-seg" href="https://www.google.com/maps/search/?api=1&amp;query=MBSA+Convention+Centre+Shah+Alam" target="_blank" rel="noopener" aria-label="Lokasi: MBSA Convention Centre, Shah Alam. Buka di Google Maps"><i class="ev-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span class="ev-tx"><em>Lokasi</em><b>Pusat Konvensyen MBSA (MBSA Convention Centre)</b><span class="ev-sub">Shah Alam, Selangor<span class="ev-go">Buka di Peta <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></span></span></a>
       </div>
     </div>
@@ -2370,17 +2370,6 @@
         if(RMQ||e.pointerType!=='mouse')return;resetTilt();var g=e.target.closest('.ev-seg');if(!g)return;var b=g.getBoundingClientRect(),dx=(e.clientX-b.left)/b.width-.5,dy=(e.clientY-b.top)/b.height-.5;
         g.style.setProperty('--ry',(dx*5).toFixed(2)+'deg');g.style.setProperty('--rx',(-dy*5).toFixed(2)+'deg');});
       ev.addEventListener('pointerleave',resetTilt);
-      ev.addEventListener('click',function(e){var c=e.target.closest('.ev-chip');if(!c)return;var d=c.getAttribute('data-day'),t=document.getElementById('aturcara');if(!t)return;
-        t.scrollIntoView({behavior:RMQ?'auto':'smooth',block:'start'});setTimeout(function(){var b=document.querySelector('.day[data-day="'+d+'"]');if(b)b.click();},RMQ?0:550);});
-      var live=document.getElementById('evLive'),lt=document.getElementById('evLiveT');
-      function stat(){var n=new Date(NOW()+28800000),ds=n.toISOString().slice(0,10),m=n.getUTCHours()*60+n.getUTCMinutes(),txt,on=false;
-        if(ds<'2026-12-18'){var ms=target-NOW(),d=Math.ceil(ms/86400000);txt=ms>86400000?'Bermula dalam '+d+' hari':'Bermula dalam '+Math.floor(ms/3600000)+' j '+Math.floor(ms%3600000/60000)+' min';}
-        else if(ds>'2026-12-18'){txt='Majlis telah tamat';}
-        else if(m<1170){txt='Bermula malam ini, 7.30 malam';}
-        else if(m<1380){txt='Sedang berlangsung';on=true;}
-        else{txt='Majlis telah tamat';}
-        lt.innerHTML=txt;live.classList.toggle('on',on);}
-      stat();setInterval(stat,30000);
     })();
   
     /* aturcara: pilih hari + timeline progress */
