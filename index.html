@@ -1656,7 +1656,7 @@
   <section id="tahniah" class="sec on-navy tn" data-tahniah>
     <div class="spark" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="sec-head reveal" style="max-width:none;text-align:center;justify-items:center"><p class="eyebrow">Ucapan Tahniah</p><h2 class="tn-h">Tahniah kepada <span>Para Pemenang</span></h2><p style="max-width:70ch">Setinggi-tinggi tahniah diucapkan kepada semua penerima Anugerah ARPA Tahun 2026. Kecemerlangan anda membuktikan bahawa reformasi perkhidmatan awam benar-benar memberi impak kepada rakyat.</p></div>
+      <div class="sec-head reveal" style="max-width:none;text-align:center;justify-items:center"><p class="eyebrow">Ucapan Tahniah</p><h2 class="tn-h">Tahniah kepada <span>Para Pemenang</span></h2><p style="max-width:70ch">Setinggi-tinggi tahniah diucapkan kepada semua penerima Anugerah ARPA Kebangsaan Tahun 2026. Kecemerlangan anda membuktikan bahawa reformasi perkhidmatan awam benar-benar memberi impak kepada rakyat.</p></div>
     </div>
     <div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div>
     <div class="tx" id="tnShow" role="region" aria-roledescription="karusel" aria-label="Ucapan tahniah mengikut anugerah" tabindex="0">
@@ -2339,7 +2339,7 @@
       var band=document.getElementById('countdown'),wrap=band.querySelector('.wrap'),inn=band.querySelector('.cd-in');
       if(window.arpaTnCelebrated)window.arpaTnCelebrated();
       function build(){
-        wrap.innerHTML='<div class="cd-fest" id="cdFest"><div class="cf-txt"><p class="eyebrow">Majlis Pengiktirafan Agenda Reformasi Perkhidmatan Awam (ARPA) Tahun 2026</p><h2 class="cf-h"><span>Tahniah!</span></h2><p class="cf-sub">Kepada semua pemenang Anugerah ARPA Tahun 2026 &mdash; kecemerlangan anda membuktikan bahawa <em>Reformasi Satu Kemestian</em> memberi impak kepada rakyat.</p><div class="cf-btns"><button type="button" class="cf-b gold" id="cfKnow">Kenali para pemenang</button><button type="button" class="cf-b" id="cfParty">Meriahkan &#10022;</button></div><div class="cf-chips" id="cfChips" aria-label="Pergi ke kategori"></div><p class="cf-hint">Tekan logo R untuk meraikan</p></div><div class="cf-tr" id="cfTr"><div class="cf-rays"></div><div class="cf-ring"></div><img decoding="async" id="cfImg" src="'+TROPHY+'" alt="Logo R ARPA" role="button" tabindex="0"></div></div>';
+        wrap.innerHTML='<div class="cd-fest" id="cdFest"><div class="cf-txt"><p class="eyebrow">Majlis Pengiktirafan Agenda Reformasi Perkhidmatan Awam (ARPA) Tahun 2026</p><h2 class="cf-h"><span>Tahniah!</span></h2><p class="cf-sub">Kepada semua pemenang Anugerah ARPA Kebangsaan Tahun 2026 &mdash; kecemerlangan anda membuktikan bahawa <em>Reformasi Satu Kemestian</em> memberi impak kepada rakyat.</p><div class="cf-btns"><button type="button" class="cf-b gold" id="cfKnow">Kenali para pemenang</button><button type="button" class="cf-b" id="cfParty">Meriahkan &#10022;</button></div><div class="cf-chips" id="cfChips" aria-label="Pergi ke kategori"></div><p class="cf-hint">Tekan logo R untuk meraikan</p></div><div class="cf-tr" id="cfTr"><div class="cf-rays"></div><div class="cf-ring"></div><img decoding="async" id="cfImg" src="'+TROPHY+'" alt="Logo R ARPA" role="button" tabindex="0"></div></div>';
         band.classList.add('done');band.setAttribute('aria-label','Tahniah kepada para pemenang');
         var cv=document.createElement('canvas');cv.id='cdConf';cv.setAttribute('aria-hidden','true');band.appendChild(cv);CF.cv=cv;CF.ctx=cv.getContext('2d');cfSize();addEventListener('resize',cfSize);
         document.getElementById('cfChips').innerHTML=list.map(function(a,i){return '<button type="button" data-i="'+i+'" style="animation-delay:'+(.4+i*.08).toFixed(2)+'s">'+a.n+'</button>';}).join('');
@@ -2379,11 +2379,14 @@
       ["8.10 malam","Ketibaan YBhg. Datuk Abdul Halim Hamzah, Ketua Pengarah Perkhidmatan Awam ",0],
       ["8.15 malam","Ketibaan YBhg. Tan Sri Dr Shamsul Azri Abu Bakar, Ketua Setiausaha Negara",0],
       ["8.20 malam","Nyanyian Lagu Negaraku dan Bacaan Doa",0],
-      ["8.30 malam","Jamuan makan bermula dan persembahan selingan",0],
-      ["8.45 malam","Ucapan alu-aluan – YBhg. Datuk Abdul Halim Hamzah, Ketua Pengarah Perkhidmatan Awam",1],
+      ["8.30 malam","Persembahan Gimik Pembukaan – Lampu & Hologram – (3 minit)",0],
+      ["8.35 malam","Jamuan makan bermula dan persembahan selingan – (20 minit)",0],
       ["9.00 malam","Ucapan – YBhg. Tan Sri Dr Shamsul Azri bin Abu Bakar, Ketua Setiausaha Negara",1],
-      ["9.20 malam","Tayangan Montaj pencapaian ARPA",0],
-      ["9.25 malam","Penyampaian Anugerah ARPA Tahun 2026 ",1,["Liputan Media Terbaik","Inspirasi Reformasi","Pelaksanaan Terbaik ARPA ILA","Kajian Kes Terbaik ARPA","Tekad Bersama Perkhidmatan Awam", "Kolaborasi Strategik Terbaik", "Penyampaian Anugerah Perdana ARPA 2026"],0],
+      ["9.20 malam","Tayangan Montaj pencapaian ARPA - (3 minit)",0],
+      ["9.30 malam","Penyampaian Anugerah ARPA Kebangsaan Tahun 2026 ",1,["Liputan Media Terbaik","Inspirasi Reformasi","Pelaksanaan Terbaik ARPA ILA","Kajian Kes Terbaik ARPA"],1],
+      ["9.35 malam","Persembahan selingan - (15 minit)",0],
+      ["10.00 malam","Penyampaian Anugerah ARPA Kebangsaan Tahun 2026 ",1,["Tekad Bersama Perkhidmatan Awam","Kolaborasi Strategik Terbaik"],1],
+      ["10.30 malam","Penyampaian Anugerah Perdana ARPA Tahun 2026 ",1],
       ["10.45 malam","Majlis tamat",0]]};
     var AC_T={1:'JUMAAT, 18 DISEMBER 2026'};
     function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
